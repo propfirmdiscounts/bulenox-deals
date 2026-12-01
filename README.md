@@ -1,6 +1,6 @@
 # Bulenox Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Bulenox discount code is PFD — 89% OFF, which can be applied on the checkout page anytime. The newest is "91% Reduction On Option 1 Challenge Fees (25K-150K) (code PFD)".
+As of December 2026, the verified Bulenox discount code is PFD — 89% OFF, which can be applied on the checkout page anytime. The newest is "91% Reduction On Option 1 Challenge Fees (25K-150K) (code PFD)".
 
 > Funded Trader Testing Ecosystem. A platform for traders training. Trade Without Risk Your Own Capital
 >
@@ -10,7 +10,7 @@ As of November 2026, the verified Bulenox discount code is PFD — 89% OFF, whic
 - Discount: 89% off (what the code takes off the firm's newest deal; it applies to every Bulenox deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-10-07
-- Trustpilot: [4.6/5 (1841 reviews)](https://www.trustpilot.com/review/bulenox.com)
+- Trustpilot: [4.6/5 (1844 reviews)](https://www.trustpilot.com/review/bulenox.com)
 - GitHub repository: [Bulenox Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/bulenox-deals)
 - Activate: [Activate Bulenox Discount Code](https://propfirmdiscount.com/go/bulenox)
 - Firm page: [Bulenox Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/bulenox/)
