@@ -2,7 +2,7 @@
 
 As of December 2026, the verified Bulenox discount code is PFD — 89% OFF, which can be applied on the checkout page anytime. The newest is "91% Reduction On Option 1 Challenge Fees (25K-150K) (code PFD)".
 
-> Funded Trader Testing Ecosystem. A platform for traders training. Trade Without Risk Your Own Capital
+> Routes to a Bulenox Master Account are explained through this profile, which pairs company information, contact details and trader reviews with official regular futures fees by account type and size. Qualification, Fast Track and Momentum differ in drawdown style, pacing and activation structure, so trailing drawdown, contract limits, consistency and payout conditions should be read alongside the entry fee for each account. Current deals and discount codes are listed on the separate Bulenox deals page.
 >
 > — Bulenox, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/bulenox.com)
 
